@@ -1,0 +1,16 @@
+# Virtual environments
+loan-default-env/
+venv/
+env/
+
+# Environment variables (secrets/API keys)
+.env
+.env.*
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files
+dataset/
