@@ -14,3 +14,8 @@ __pycache__/
 
 # Data files
 dataset/
+
+# Image files
+*.png
+*.jpg
+reports/
