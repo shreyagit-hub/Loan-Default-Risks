@@ -1,0 +1,16 @@
+{
+  "best_tree_depth": 8,
+  "random_forest_params": {
+    "model__n_estimators": 400,
+    "model__min_samples_leaf": 1,
+    "model__max_features": 0.5,
+    "model__max_depth": 15
+  },
+  "gradient_boosting_params": {
+    "model__min_samples_leaf": 100,
+    "model__max_leaf_nodes": 15,
+    "model__max_iter": 200,
+    "model__learning_rate": 0.1,
+    "model__l2_regularization": 1.0
+  }
+}
