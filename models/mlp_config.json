@@ -1,0 +1,102 @@
+{
+  "architecture": {
+    "n_num": 11,
+    "cat_cardinalities": [
+      5,
+      7
+    ],
+    "emb_dims": [
+      3,
+      4
+    ],
+    "hidden": [
+      64,
+      32
+    ],
+    "dropout": 0.2
+  },
+  "preprocessing": {
+    "num_cols": [
+      "person_age",
+      "person_income_log",
+      "person_emp_length",
+      "loan_amnt",
+      "loan_int_rate",
+      "loan_percent_income",
+      "cb_person_cred_hist_length",
+      "grade_num"
+    ],
+    "bin_cols": [
+      "cb_default_flag",
+      "high_lpi",
+      "emp_length_missing"
+    ],
+    "cat_cols": [
+      "person_home_ownership",
+      "loan_intent"
+    ],
+    "medians": {
+      "person_age": 26.0,
+      "person_income_log": 10.915106645867503,
+      "person_emp_length": 4.0,
+      "loan_amnt": 8000.0,
+      "loan_int_rate": 10.99,
+      "loan_percent_income": 0.15,
+      "cb_person_cred_hist_length": 4.0,
+      "grade_num": 1.0
+    },
+    "means": {
+      "person_age": 27.691249724487548,
+      "person_income_log": 10.923081001516064,
+      "person_emp_length": 4.756094335463963,
+      "loan_amnt": 9579.83799867754,
+      "loan_int_rate": 11.027179193299537,
+      "loan_percent_income": 0.1702486224377342,
+      "cb_person_cred_hist_length": 5.793916685034164,
+      "grade_num": 1.2234957020057307
+    },
+    "stds": {
+      "person_age": 6.188521348152564,
+      "person_income_log": 0.5639126065518396,
+      "person_emp_length": 3.9716066881265815,
+      "loan_amnt": 6307.934368258257,
+      "loan_int_rate": 3.086344831165963,
+      "loan_percent_income": 0.10659951186513678,
+      "cb_person_cred_hist_length": 4.047119213170421,
+      "grade_num": 1.1694984182032468
+    },
+    "cat_maps": {
+      "person_home_ownership": {
+        "MORTGAGE": 1,
+        "OTHER": 2,
+        "OWN": 3,
+        "RENT": 4
+      },
+      "loan_intent": {
+        "DEBTCONSOLIDATION": 1,
+        "EDUCATION": 2,
+        "HOMEIMPROVEMENT": 3,
+        "MEDICAL": 4,
+        "PERSONAL": 5,
+        "VENTURE": 6
+      }
+    }
+  },
+  "training": {
+    "seed": 42,
+    "lr": 0.003,
+    "weight_decay": 1e-05,
+    "batch_size": 512,
+    "max_epochs": 150,
+    "chosen_architecture": "medium (64-32)",
+    "early_stopping_patience": 10
+  },
+  "validation": {
+    "roc_auc": 0.9323258559154424,
+    "pr_auc": 0.8827558673127263,
+    "best_threshold_by_cost": 0.67,
+    "five_seed_roc_auc_mean": 0.9315896370213779,
+    "five_seed_roc_auc_std": 0.0006310244628104818
+  },
+  "note": "Chosen and early-stopped on the validation set. The test set has NOT been used."
+}
