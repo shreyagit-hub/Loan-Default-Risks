@@ -1,0 +1,27 @@
+{
+  "model_file": "Gradient_boosting.joblib",
+  "threshold": 0.51,
+  "threshold_rule": "flag the loan as high risk (reject or send to manual review) when predicted default probability >= threshold",
+  "chosen_on": "validation set, by lowest total cost under the cost assumptions below",
+  "cost_assumptions": {
+    "loss_given_default": 0.6,
+    "interest_years": 3
+  },
+  "near_optimal_threshold_range": [
+    0.48,
+    0.56
+  ],
+  "bootstrap_95_interval_for_best_threshold": [
+    0.29,
+    0.68
+  ],
+  "validation_results_at_threshold": {
+    "precision": 0.9747793190416141,
+    "recall": 0.7271872060206962,
+    "f1": 0.8329741379310346,
+    "loans_flagged_share": 0.16310160427807488,
+    "total_cost": 1582701.675,
+    "saving_vs_approve_everyone": 0.7716080102341206
+  },
+  "note": "Cost assumptions are illustrative. The test set has not been used to choose any of these values."
+}
