@@ -1,0 +1,82 @@
+{
+  "numeric": {
+    "person_age": {
+      "min": 20.0,
+      "max": 94.0,
+      "p99_5": 54.0,
+      "median": 26.0
+    },
+    "person_income": {
+      "min": 4080.0,
+      "max": 2039784.0,
+      "p99_5": 300000.0,
+      "median": 55000.0
+    },
+    "person_emp_length": {
+      "min": 0.0,
+      "max": 38.0,
+      "p99_5": 19.0,
+      "median": 4.0
+    },
+    "loan_amnt": {
+      "min": 500.0,
+      "max": 35000.0,
+      "p99_5": 35000.0,
+      "median": 8000.0
+    },
+    "loan_int_rate": {
+      "min": 5.42,
+      "max": 23.22,
+      "p99_5": 19.397200000000012,
+      "median": 10.99
+    },
+    "cb_person_cred_hist_length": {
+      "min": 2.0,
+      "max": 30.0,
+      "p99_5": 22.0,
+      "median": 4.0
+    }
+  },
+  "categorical": {
+    "person_home_ownership": {
+      "options": [
+        "MORTGAGE",
+        "OTHER",
+        "OWN",
+        "RENT"
+      ],
+      "mode": "RENT"
+    },
+    "loan_intent": {
+      "options": [
+        "DEBTCONSOLIDATION",
+        "EDUCATION",
+        "HOMEIMPROVEMENT",
+        "MEDICAL",
+        "PERSONAL",
+        "VENTURE"
+      ],
+      "mode": "EDUCATION"
+    },
+    "loan_grade": {
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "mode": "A"
+    },
+    "cb_person_default_on_file": {
+      "options": [
+        "N",
+        "Y"
+      ],
+      "mode": "N"
+    }
+  },
+  "note": "Built from the training split only. Used for the app's input ranges and the 'typical borrower'."
+}

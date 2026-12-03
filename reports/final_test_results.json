@@ -1,0 +1,69 @@
+{
+  "final_model": "Gradient_boosting.joblib",
+  "threshold": 0.51,
+  "cost_assumptions": {
+    "loss_given_default": 0.6,
+    "interest_years": 3
+  },
+  "test_rows": 4862,
+  "test_default_rate": 0.21863430686960098,
+  "test_metrics": {
+    "precision": 0.9782051282051282,
+    "recall": 0.7177798682972719,
+    "f1": 0.8279978296256104,
+    "accuracy": 0.9348004936240231,
+    "roc_auc": 0.94453385143439,
+    "pr_auc": 0.9009664392362349,
+    "brier": 0.053533741060202616,
+    "share_flagged": 0.16042780748663102
+  },
+  "test_95_intervals": {
+    "precision": [
+      0.9668355580239476,
+      0.9883143208143209
+    ],
+    "recall": [
+      0.6889779691083715,
+      0.7460065429510354
+    ],
+    "f1": [
+      0.808187134502924,
+      0.8472762240894253
+    ],
+    "roc_auc": [
+      0.9355414748406526,
+      0.9530356311658448
+    ],
+    "pr_auc": [
+      0.8865027501021158,
+      0.9145443221279198
+    ]
+  },
+  "validation_metrics": {
+    "precision": 0.9747793190416141,
+    "recall": 0.7271872060206962,
+    "f1": 0.8329741379310345,
+    "accuracy": 0.9362402303578774,
+    "roc_auc": 0.9475084669753912,
+    "pr_auc": 0.9052107137089075,
+    "brier": 0.052361235223007375,
+    "share_flagged": 0.16310160427807488
+  },
+  "confusion": {
+    "caught_defaults": 763,
+    "missed_defaults": 300,
+    "wrongly_rejected": 17,
+    "correct_approvals": 3782
+  },
+  "cost": {
+    "approve_everyone": 6863730.0,
+    "final_model": 1739041.1625,
+    "saving_vs_approve_everyone": 0.7466332209308932,
+    "saving_95_interval": [
+      0.7173272331768725,
+      0.7804365456701603
+    ],
+    "hand_written_rule_saving": 0.4760665902504906
+  },
+  "note": "Evaluated once on the locked test set. Nothing was tuned after seeing these numbers."
+}
